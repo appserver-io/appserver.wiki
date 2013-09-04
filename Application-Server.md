@@ -1,1 +1,0 @@
-The project is focused on development of a multithreaded application server for PHP, written in PHP. Written in PHP to enable the collaboration of PHP community and to establish itself as a standard solution for enterprise applications in the PHP ecosystem.
