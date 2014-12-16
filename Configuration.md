@@ -302,7 +302,12 @@ in `/opt/appserver/etc/appserver/conf.d/context.xml`
       name="ServletManager"
       beanInterface="ServletContext"
       type="AppserverIo\Appserver\ServletEngine\ServletManager"
-      factory="AppserverIo\Appserver\ServletEngine\ServletManagerFactory"/>
+      factory="AppserverIo\Appserver\ServletEngine\ServletManagerFactory">
+      <directories>
+        <directory enforced="true">/WEB-INF/classes</directory>
+        <directory enforced="true">/vendor/appserver-io/routlt/src</directory>
+      </directories>
+    </manager>
 
     <!-- provides functionality to handle HTTP sessions -->
     <manager 
