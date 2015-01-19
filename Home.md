@@ -1,1 +1,1 @@
-The documentation has moved to our [website](http://appserver.io/documentation.html)!
+The documentation has been moved to our [website](http://appserver.io/documentation.html)!
